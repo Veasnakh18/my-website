@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="account.css" />
+    <title>Account</title>
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/512/8345/8345328.png"
+    />
+  </head>
+  <body>
+    <section>
+      <div class="control_2div" style="display: flex">
+        <div
+          class="for_picture"
+          style="
+            border: 1px solid black;
+            border: radius 10px;
+            width: 40%;
+            height: 500px;
+          "
+        ></div>
+        <div
+          class="for_login"
+          style="
+            border: 1px solid black;
+            border: radius 10px;
+            width: 50%;
+            height: auto;
+            padding: 10px;
+          "
+        >
+          <header>
+            <h1
+              style="
+                font-family:
+                  &quot;Lucida Sans&quot;, &quot;Lucida Sans Regular&quot;,
+                  &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;,
+                  Geneva, Verdana, sans-serif;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin: auto;
+              "
+            >
+              Login Account
+            </h1>
+            <br />
+            <p
+              style="
+                font-family: &quot;Courier New&quot;, Courier, monospace;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin: auto;
+              "
+            >
+              Please input Data
+            </p>
+          </header>
+          <br />
+          <section>
+            <form id="form">
+              <div>
+                <option
+                  style="
+                    font-family:
+                      &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana, sans-serif;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 47%;
+                  "
+                >
+                  Enter Name :
+                </option>
+                <input
+                  style="
+                    border: 1px solid gray;
+                    border-radius: 15px;
+                    padding: 10px;
+                    width: 60%;
+                    height: 20px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    margin: auto;
+                  "
+                  type="text"
+                  id="name"
+                  placeholder="Enter Name ..."
+                />
+              </div>
+              <br />
+              <div>
+                <option
+                  style="
+                    font-family:
+                      &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana, sans-serif;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 45%;
+                  "
+                >
+                  Enter Password :
+                </option>
+                <input
+                  style="
+                    border: 1px solid gray;
+                    border-radius: 15px;
+                    padding: 10px;
+                    width: 60%;
+                    height: 20px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    margin: auto;
+                  "
+                  type="password"
+                  id="password"
+                  placeholder="Enter password ..."
+                />
+              </div>
+              <br />
+              <button
+                id="submit"
+                class="submit"
+                style="
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  margin: auto;
+                  border: 1px solid gray;
+                  border-radius: 10px;
+                  width: 30%;
+                  height: 40px;
+                  cursor: pointer;
+                  background-color: rgb(84, 84, 255);
+                  color: white;
+                "
+              >
+                Login
+              </button>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+    <br />
+    <button
+      class="button"
+      onclick="window.location.href = 'index.html'"
+      style="
+        border: 1px solid black;
+        border-radius: 20px;
+        width: 10%;
+        height: auto;
+        padding: 10px;
+        cursor: pointer;
+        background-color: rgb(50, 50, 150);
+      "
+    >
+      Back
+    </button>
+  </body>
+</html>
