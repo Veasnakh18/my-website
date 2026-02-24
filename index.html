@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header
+      style="
+        font-family: &quot;Courier New&quot;, Courier, monospace;
+        font-size: 30px;
+        color: white;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+      "
+    >
+      <div
+        style="
+          display: flex;
+          justify-content: space-between;
+          align-items: baseline;
+          gap: 20px;
+          background-color: rgb(35, 34, 34);
+          padding: 10px;
+        "
+      >
+        <div class="title1" onclick="window.location.href = 'index.html'">
+          <h1
+            style="
+              font-family: &quot;Courier New&quot;, Courier, monospace;
+              font-size: 30px;
+              color: green;
+              cursor: pointer;
+            "
+          >
+            Shop
+          </h1>
+        </div>
+        <nav
+          class="buttong_btn"
+          style="
+            font-size: 20px;
+            display: flex;
+            justify-content: baseline;
+            align-items: baseline;
+            gap: 20px;
+          "
+        >
+          <p
+            class="btn"
+            style="
+              cursor: pointer;
+              border-radius: 10px;
+              padding: 5px;
+              transition: all 0.3s ease;
+              transform: translateY(-2px);
+            "
+          >
+            Home
+          </p>
+          <p
+            class="btn"
+            style="
+              cursor: pointer;
+              border-radius: 10px;
+              padding: 5px;
+              transition: all 0.3s ease;
+              transform: translateY(-2px);
+            "
+          >
+            Eletronic
+          </p>
+          <p
+            class="btn"
+            style="
+              cursor: pointer;
+              border-radius: 10px;
+              padding: 5px;
+              transition: all 0.3s ease;
+              transform: translateY(-2px);
+            "
+          >
+            Accessories
+          </p>
+          <p
+            class="btn"
+            style="
+              cursor: pointer;
+              border-radius: 10px;
+              padding: 5px;
+              transition: all 0.3s ease;
+              transform: translateY(-2px);
+            "
+          >
+            Contact
+          </p>
+          <p
+            class="btn"
+            style="
+              cursor: pointer;
+              border-radius: 10px;
+              padding: 5px;
+              transition: all 0.3s ease;
+              transform: translateY(-2px);
+            "
+          >
+            Food
+          </p>
+        </nav>
+        <nav
+          class="about"
+          style="
+            font-size: 20px;
+            display: flex;
+            justify-content: right;
+            align-items: baseline;
+            gap: 20px;
+            margin-left: auto;
+            padding-right: 20px;
+          "
+        >
+          <p
+            class="about1"
+            style="
+              border: 1px solid green;
+              border-radius: 5px;
+              padding: 5px;
+              cursor: pointer;
+            "
+          >
+            About Us
+          </p>
+          <p
+            class="account"
+            style="
+              border: 1px solid green;
+              border-radius: 5px;
+              padding: 5px;
+              cursor: pointer;
+            "
+          >
+            Account
+          </p>
+        </nav>
+      </div>
+    </header>
+
+    <section style="display: flex">
+      <div style="width: 80%">
+        <section>
+          <div
+            id="for_piture"
+            style="
+              border: 1px solid none;
+              border-radius: 2px;
+              width: 100%;
+              height: 500px;
+            "
+          >
+            <img
+              id="for_picture_img"
+              width="100%"
+              height="500px"
+              src="https://dlcdnrog.asus.com/rog/media/1461084809567.webp"
+              alt=""
+              style="transition: all 0.3s ease"
+            />
+          </div>
+          <div
+            class=""
+            id=""
+            style="
+              border: 1px solid none;
+              border-radius: 2px;
+              width: 100%;
+              height: auto;
+              display: flex;
+              gap: 20px;
+              background-color: rgb(35, 34, 34);
+              color: white;
+            "
+          >
+            <!-- // This is the second div element with a border and rounded corners -->
+            <div
+              class="conbox"
+              style="
+                border: 1px solid none;
+                border-radius: 2px;
+                width: 20%;
+                height: auto;
+                color: white;
+              "
+            >
+              <div
+                style="
+                  font-family: Arial, sans-serif;
+                  font-size: 15px;
+                  padding: 10px;
+                  border: 1px solid none;
+                  border-radius: 5px;
+                  width: auto;
+                  background-color: rgb(133, 133, 133);
+                "
+              >
+                ឧបករណ៍អេឡិចត្រូនិច
+              </div>
+              <div id="elemsnt1" style="padding: 5px">
+                <div style="display: flex; align-items: center; gap: 10px">
+                  <img
+                    src="https://logo.com/image-cdn/images/kts928pd/production/8077ba1374844d64a13f9e893a575dbaeee5b67c-364x374.png?w=1080&q=72&fm=webp"
+                    width="20px"
+                    alt=""
+                  />
+                  <h1 style="font-size: 10px; font-family: Arial, sans-serif">
+                    Electronic
+                  </h1>
+                </div>
+                <div style="display: flex; align-items: center; gap: 10px">
+                  <img
+                    src="https://media.istockphoto.com/id/805158010/vector/computer-vector-icon.jpg?s=612x612&w=is&k=20&c=VS0etkaamCT_rS31twL2H1Max7ioFYAS_MetXwpFEdg="
+                    width="20px"
+                    alt=""
+                  />
+                  <h1 style="font-size: 10px; font-family: Arial, sans-serif">
+                    Computer
+                  </h1>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    font-size: 10px;
+                    font-family: Arial, sans-serif;
+                    gap: 30%;
+                    padding: 5px;
+                  "
+                >
+                  <p>Text</p>
+                  <p>Text</p>
+                  <p>Text</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- //////// -->
+            <div
+              class="conbox"
+              style="
+                border: 1px solid none;
+                border-radius: 2px;
+                width: 20%;
+                height: auto;
+              "
+            >
+              <div
+                style="
+                  font-family: Arial, sans-serif;
+                  font-size: 15px;
+                  padding: 10px;
+                  border: 1px solid none;
+                  border-radius: 5px;
+                  width: auto;
+                  background-color: rgb(133, 133, 133);
+                "
+              >
+                គ្រឿង Computer
+              </div>
+              <div id="elemsnt1" style="padding: 5px">
+                <div style="display: flex; align-items: center; gap: 10px">
+                  <img
+                    src="https://t3.ftcdn.net/jpg/02/06/88/62/360_F_206886237_Bijk51PaRwOjWCXG7VuzMPIDta5emP3o.jpg"
+                    width="20px"
+                    alt=""
+                  />
+                  <h1 style="font-size: 10px; font-family: Arial, sans-serif">
+                    Electronic
+                  </h1>
+                </div>
+                <div style="display: flex; align-items: center; gap: 10px">
+                  <img
+                    src="https://media.istockphoto.com/id/805158010/vector/computer-vector-icon.jpg?s=612x612&w=is&k=20&c=VS0etkaamCT_rS31twL2H1Max7ioFYAS_MetXwpFEdg="
+                    width="20px"
+                    alt=""
+                  />
+                  <h1 style="font-size: 10px; font-family: Arial, sans-serif">
+                    Computer
+                  </h1>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    font-size: 10px;
+                    font-family: Arial, sans-serif;
+                    gap: 30%;
+                    padding: 5px;
+                  "
+                >
+                  <p>CPU</p>
+                  <p>RAM</p>
+                  <p>GPU</p>
+                </div>
+              </div>
+            </div>
+            <!-- \\\\\\\ -->
+            <div
+              class="conbox"
+              style="
+                border: 1px solid none;
+                border-radius: 2px;
+                width: 20%;
+                height: auto;
+              "
+            >
+              <div
+                style="
+                  font-family: Arial, sans-serif;
+                  font-size: 15px;
+                  padding: 10px;
+                  border: 1px solid none;
+                  border-radius: 5px;
+                  width: auto;
+                  background-color: rgb(133, 133, 133);
+                "
+              >
+                Element
+              </div>
+              <div id="elemsnt1" style="padding: 5px">
+                <div style="display: flex; align-items: center; gap: 10px">
+                  <img
+                    src="https://logo.com/image-cdn/images/kts928pd/production/8077ba1374844d64a13f9e893a575dbaeee5b67c-364x374.png?w=1080&q=72&fm=webp"
+                    width="20px"
+                    alt=""
+                  />
+                  <h1 style="font-size: 10px; font-family: Arial, sans-serif">
+                    Title
+                  </h1>
+                </div>
+                <div style="display: flex; align-items: center; gap: 10px">
+                  <img
+                    src="https://media.istockphoto.com/id/805158010/vector/computer-vector-icon.jpg?s=612x612&w=is&k=20&c=VS0etkaamCT_rS31twL2H1Max7ioFYAS_MetXwpFEdg="
+                    width="20px"
+                    alt=""
+                  />
+                  <h1 style="font-size: 10px; font-family: Arial, sans-serif">
+                    Title
+                  </h1>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    font-size: 10px;
+                    font-family: Arial, sans-serif;
+                    gap: 30%;
+                    padding: 5px;
+                  "
+                >
+                  <p>Text</p>
+                  <p>Text</p>
+                  <p>Text</p>
+                </div>
+              </div>
+            </div>
+            <!-- \\\\\\\ -->
+            <div
+              class="conbox"
+              style="
+                border: 1px solid none;
+                border-radius: 2px;
+                width: 20%;
+                height: auto;
+              "
+            >
+              <div
+                style="
+                  font-family: Arial, sans-serif;
+                  font-size: 15px;
+                  padding: 10px;
+                  border: 1px solid none;
+                  border-radius: 5px;
+                  width: auto;
+                  background-color: rgb(133, 133, 133);
+                "
+              >
+                Element
+              </div>
+              <div id="elemsnt1" style="padding: 5px">
+                <div style="display: flex; align-items: center; gap: 10px">
+                  <img
+                    src="https://logo.com/image-cdn/images/kts928pd/production/8077ba1374844d64a13f9e893a575dbaeee5b67c-364x374.png?w=1080&q=72&fm=webp"
+                    width="20px"
+                    alt=""
+                  />
+                  <h1 style="font-size: 10px; font-family: Arial, sans-serif">
+                    Title
+                  </h1>
+                </div>
+                <div style="display: flex; align-items: center; gap: 10px">
+                  <img
+                    src="https://media.istockphoto.com/id/805158010/vector/computer-vector-icon.jpg?s=612x612&w=is&k=20&c=VS0etkaamCT_rS31twL2H1Max7ioFYAS_MetXwpFEdg="
+                    width="20px"
+                    alt=""
+                  />
+                  <h1 style="font-size: 10px; font-family: Arial, sans-serif">
+                    Title
+                  </h1>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    font-size: 10px;
+                    font-family: Arial, sans-serif;
+                    gap: 30%;
+                    padding: 5px;
+                  "
+                >
+                  <p>Text</p>
+                  <p>Text</p>
+                  <p>Text</p>
+                </div>
+              </div>
+            </div>
+            <!-- \\\\\\\ -->
+            <div
+              class="conbox"
+              style="
+                border: 1px solid none;
+                border-radius: 2px;
+                width: 20%;
+                height: auto;
+              "
+            >
+              <div
+                style="
+                  font-family: Arial, sans-serif;
+                  font-size: 15px;
+                  padding: 10px;
+                  border: 1px solid none;
+                  border-radius: 5px;
+                  width: auto;
+                  background-color: rgb(133, 133, 133);
+                "
+              >
+                Element
+              </div>
+              <div id="elemsnt1" style="padding: 5px">
+                <div style="display: flex; align-items: center; gap: 10px">
+                  <img
+                    src="https://logo.com/image-cdn/images/kts928pd/production/8077ba1374844d64a13f9e893a575dbaeee5b67c-364x374.png?w=1080&q=72&fm=webp"
+                    width="20px"
+                    alt=""
+                  />
+                  <h1 style="font-size: 10px; font-family: Arial, sans-serif">
+                    Title
+                  </h1>
+                </div>
+                <div style="display: flex; align-items: center; gap: 10px">
+                  <img
+                    src="https://media.istockphoto.com/id/805158010/vector/computer-vector-icon.jpg?s=612x612&w=is&k=20&c=VS0etkaamCT_rS31twL2H1Max7ioFYAS_MetXwpFEdg="
+                    width="20px"
+                    alt=""
+                  />
+                  <h1 style="font-size: 10px; font-family: Arial, sans-serif">
+                    Title
+                  </h1>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    font-size: 10px;
+                    font-family: Arial, sans-serif;
+                    gap: 30%;
+                    padding: 5px;
+                  "
+                >
+                  <p>Text</p>
+                  <p>Text</p>
+                  <p>Text</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            id="black-bar"
+            style="
+              height: auto;
+              width: 100%;
+              background-color: rgb(35, 34, 34);
+              border: 1px solid none;
+              border-radius: 2px;
+              padding: 5px;
+              display: flex;
+              gap: 1px;
+            "
+          >
+            <div
+              class="box"
+              style="
+                border: 1px solid gray;
+                border-radius: 10px;
+                padding: 5px;
+                width: 30%;
+                height: 200px;
+                margin: 20px auto;
+                background-image: url(&quot;https://dlcdnwebimgs.asus.com/gain/0075CD12-E145-49F5-916C-EF86E8691207/w750/h470/fwebp&quot;);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                transition: all 0.3s ease;
+              "
+            ></div>
+            <div
+              class="box"
+              style="
+                border: 1px solid gray;
+                border-radius: 10px;
+                padding: 5px;
+                width: 30%;
+                height: 200px;
+                margin: 20px auto;
+                background-image: url(https://i.ytimg.com/vi/YGyRL4bGSz0/maxresdefault.jpg);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                transition: all 0.3s ease;
+              "
+            ></div>
+            <div
+              class="box"
+              style="
+                border: 1px solid gray;
+                border-radius: 10px;
+                padding: 5px;
+                width: 30%;
+                height: 200px;
+                margin: 20px auto;
+                background-image: url(https://external-preview.redd.it/is-rgb-a-thing-of-the-past-asuss-new-rog-g1000-gaming-v0-EOWIrqlCLbQIOamkoxTkgZHOxlNbWDwy_ZIo1-z6J54.jpeg?width=640&crop=smart&auto=webp&s=668b710b4c9840aa1526624011ec3e65838e75ab);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                transition: all 0.3s ease;
+              "
+            ></div>
+          </div>
+          <div
+            id="black-bar"
+            style="
+              height: auto;
+              width: 100%;
+              background-color: rgb(35, 34, 34);
+              border: 1px solid none;
+              border-radius: 2px;
+              padding: 5px;
+              display: flex;
+              margin-top: -20px;
+              gap: 1px;
+            "
+          >
+            <div
+              class="box"
+              style="
+                border: 1px solid gray;
+                border-radius: 10px;
+                padding: 5px;
+                width: 30%;
+                height: 200px;
+                margin: 20px auto;
+                background-image: url(https://rukminim2.flixcart.com/image/480/480/xif0q/poster/v/x/m/small-spos10450-poster-for-hotel-restaurant-caterer-sticker-cold-original-imaghs7pergvzfvv.jpeg?q=90);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                transition: all 0.3s ease;
+              "
+            ></div>
+            <div
+              class="box"
+              style="
+                border: 1px solid gray;
+                border-radius: 10px;
+                padding: 5px;
+                width: 30%;
+                height: 200px;
+                margin: 20px auto;
+                background-image: url(https://i.cbc.ca/ais/1.7428441,1736538511000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                transition: all 0.3s ease;
+              "
+            ></div>
+            <div
+              class="box"
+              style="
+                border: 1px solid gray;
+                border-radius: 10px;
+                padding: 5px;
+                width: 30%;
+                height: 200px;
+                margin: 20px auto;
+                background-image: url(https://assets.publishing.service.gov.uk/media/68763c6bcfc3756455bb6a42/s960_Food.jpeg);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                transition: all 0.3s ease;
+              "
+            ></div>
+          </div>
+          <!-- control 2div -->
+          <div
+            class=""
+            style="
+              display: flex;
+              flex-direction: row;
+              justify-content: center;
+              align-items: center;
+            "
+          >
+            <div
+              style="
+                border: 1px solid none;
+                border-radius: 1px;
+                padding: 3px;
+                width: 50%;
+                height: 30px;
+                background-color: black;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+              "
+            >
+              <p
+                style="
+                  font-family:
+                    &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                    &quot;Trebuchet MS&quot;, sans-serif;
+                  color: white;
+                "
+              >
+                for text element
+              </p>
+            </div>
+            <div
+              style="
+                border: 1px solid none;
+                border-radius: 1px;
+                padding: 3px;
+                width: 50%;
+                height: 30px;
+                background-color: black;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+              "
+            >
+              <p
+                style="
+                  font-family:
+                    &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                    &quot;Trebuchet MS&quot;, sans-serif;
+                  color: white;
+                "
+              >
+                for text element
+              </p>
+            </div>
+          </div>
+          <!-- -------------------- -->
+          <div
+            class=""
+            style="
+              display: flex;
+              flex-direction: row;
+              justify-content: center;
+              align-items: center;
+            "
+          >
+            <div
+              style="
+                border: 1px solid none;
+                border-radius: 5px;
+                padding: 3px;
+                width: 50%;
+                height: auto;
+                background-color: rgb(61, 61, 61);
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+              "
+            >
+              <p
+                style="
+                  font-family:
+                    &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                    &quot;Trebuchet MS&quot;, sans-serif;
+                  color: white;
+                "
+              >
+                <pre>
+
+                  .
+                  .
+                  .
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  .
+                </pre>
+              </p>
+            </div>
+            <div
+              style="
+                border: 1px solid gray;
+                border-radius: 5px;
+                padding: 3px;
+                width: 50%;
+                height: auto;
+                background-color: rgb(61, 61, 61);
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+              "
+            >
+              <p
+                style="
+                  font-family:
+                    &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                    &quot;Trebuchet MS&quot;, sans-serif;
+                  color: white;
+                "
+              >
+                <pre>
+
+                  .
+                  .
+                  .
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  .
+                </pre>
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- -------------------------------- -->
+      <div
+        style="
+          border: 1px solid none;
+          border-radius: 1px;
+          padding: 5px;
+          width: 20%;
+          height: 700px;
+          background-color: rgb(35, 34, 34);
+          position: fixed;
+          right: 0;
+          top: 95px;
+        "
+      >
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            color: white;
+            padding: 5px;
+          "
+        >
+          <p
+            class="text"
+            style="font-family: &quot;Courier New&quot;, Courier, monospace"
+          >
+            Text
+          </p>
+          <p
+            style="
+              font-family: &quot;Courier New&quot;, Courier, monospace;
+              position: absolute;
+              right: 10px;
+            "
+          >
+            Time
+          </p>
+        </div>
+        <div
+          class="row2"
+          style="
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            color: white;
+            padding: 5px;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              flex-direction: row;
+              justify-content: center;
+              align-items: center;
+              gap: 5px;
+            "
+          >
+            <img
+              src="https://static.vecteezy.com/system/resources/previews/042/156/691/non_2x/delete-icon-in-trendy-outline-style-isolated-on-white-background-delete-silhouette-symbol-for-your-website-design-logo-app-ui-illustration-eps10-free-vector.jpg"
+              width="20px"
+              height="20px"
+              alt=""
+            />
+            <p style="font-family: &quot;Courier New&quot;, Courier, monospace">
+              Delete
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="row3"
+          style="
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 50%;
+            color: white;
+          "
+        >
+          <div
+            class="sum_button"
+            style="
+              display: flex;
+              flex-direction: row;
+              justify-content: center;
+              align-items: center;
+              gap: 10px;
+              position: absolute;
+              left: 20px;
+            "
+          >
+            <p
+              style="
+                font-size: 20px;
+                font-weight: bold;
+                font-family: &quot;Courier New&quot;, Courier, monospace;
+                cursor: pointer;
+              "
+            >
+              +
+            </p>
+            <p
+              style="
+                font-size: 20px;
+                font-family: &quot;Courier New&quot;, Courier, monospace;
+                cursor: pointer;
+              "
+            >
+              -
+            </p>
+          </div>
+          <div
+            style="
+              display: flex;
+              flex-direction: row;
+              justify-content: center;
+              align-items: center;
+              gap: 10px;
+              position: absolute;
+              right: 20px;
+            "
+          >
+            <p>text</p>
+            <img src="" alt="" />
+          </div>
+        </div>
+        <div
+          class=""
+          style="
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            font-family: &quot;Courier New&quot;, Courier, monospace;
+            color: white;
+          "
+        >
+          <p class="border1">text</p>
+          <p class="border1">text</p>
+          <p class="border1">text</p>
+          <p class="border1">text</p>
+          <p class="border1">text</p>
+        </div>
+        <div class="" style="color: white; padding: 5px">
+          <p>Text</p>
+          <p>Text</p>
+        </div>
+        <button
+          class="button"
+          id=""
+          style="
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            width: 90%;
+            height: 50px;
+            font-family: &quot;Courier New&quot;, Courier, monospace;
+            background-color: green;
+            border: 1px solid none;
+            border-radius: 10px;
+            color: white;
+          "
+        >
+          Button
+        </button>
+        <br />
+        <div
+          style="
+            border: 1px solid green;
+            border-radius: 10px;
+            padding: 5px;
+            width: 95%;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+          "
+        >
+          Picture
+        </div>
+        <br />
+        <div
+          style="
+            border: 1px solid green;
+            border-radius: 10px;
+            padding: 5px;
+            width: 95%;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+          "
+        >
+          Picture
+        </div>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
