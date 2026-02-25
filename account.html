@@ -12,7 +12,10 @@
   </head>
   <body>
     <section>
-      <div class="control_2div" style="display: flex">
+      <div
+        class="control_2div"
+        style="display: flex; color: white; width: 100%; height: auto"
+      >
         <div
           class="for_picture"
           style="
@@ -21,131 +24,230 @@
             width: 40%;
             height: 500px;
           "
-        ></div>
-        <div
-          class="for_login"
-          style="
-            border: 1px solid black;
-            border: radius 10px;
-            width: 50%;
-            height: auto;
-            padding: 10px;
-          "
         >
-          <header>
+          <div>
             <h1
               style="
-                font-family:
-                  &quot;Lucida Sans&quot;, &quot;Lucida Sans Regular&quot;,
-                  &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;,
-                  Geneva, Verdana, sans-serif;
                 display: flex;
                 justify-content: center;
                 align-items: center;
                 margin: auto;
               "
             >
-              Login Account
+              Shopping
             </h1>
-            <br />
-            <p
+          </div>
+        </div>
+        <div class="for_phone">
+          <div class="controll_login">
+            <div
+              class="for_login"
               style="
-                font-family: &quot;Courier New&quot;, Courier, monospace;
-                display: flex;
-                justify-content: center;
-                align-items: center;
-                margin: auto;
+                background-image: url(https://t4.ftcdn.net/jpg/05/12/20/21/360_F_512202172_jfpZFlxHVmbpgzj53AfESns0UBrIv2Wd.jpg);
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
               "
             >
-              Please input Data
-            </p>
-          </header>
-          <br />
-          <section>
-            <form id="form">
-              <div>
-                <option
+              <header>
+                <h1
                   style="
                     font-family:
-                      &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana, sans-serif;
-                    display: flex;
-                    justify-content: center;
-                    align-items: center;
-                    margin-right: 47%;
-                  "
-                >
-                  Enter Name :
-                </option>
-                <input
-                  style="
-                    border: 1px solid gray;
-                    border-radius: 15px;
-                    padding: 10px;
-                    width: 60%;
-                    height: 20px;
+                      &quot;Lucida Sans&quot;, &quot;Lucida Sans Regular&quot;,
+                      &quot;Lucida Grande&quot;,
+                      &quot;Lucida Sans Unicode&quot;, Geneva, Verdana,
+                      sans-serif;
                     display: flex;
                     justify-content: center;
                     align-items: center;
                     margin: auto;
                   "
-                  type="text"
-                  id="name"
-                  placeholder="Enter Name ..."
-                />
-              </div>
-              <br />
-              <div>
-                <option
-                  style="
-                    font-family:
-                      &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana, sans-serif;
-                    display: flex;
-                    justify-content: center;
-                    align-items: center;
-                    margin-right: 45%;
-                  "
                 >
-                  Enter Password :
-                </option>
-                <input
+                  Login Account
+                </h1>
+                <br />
+                <p
                   style="
-                    border: 1px solid gray;
-                    border-radius: 15px;
-                    padding: 10px;
-                    width: 60%;
-                    height: 20px;
+                    font-family: &quot;Courier New&quot;, Courier, monospace;
                     display: flex;
                     justify-content: center;
                     align-items: center;
                     margin: auto;
                   "
-                  type="password"
-                  id="password"
-                  placeholder="Enter password ..."
-                />
-              </div>
+                >
+                  Please input Data
+                </p>
+              </header>
               <br />
-              <button
-                id="submit"
-                class="submit"
+              <section>
+                <form id="form">
+                  <div>
+                    <option
+                      style="
+                        font-family:
+                          &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana,
+                          sans-serif;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        margin-right: 47%;
+                      "
+                    >
+                      Enter Name :
+                    </option>
+                    <input
+                      style="
+                        border: 1px solid gray;
+                        border-radius: 15px;
+                        padding: 10px;
+                        width: 60%;
+                        height: 20px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        margin: auto;
+                      "
+                      type="text"
+                      id="name"
+                      placeholder="Enter Name ..."
+                    />
+                  </div>
+                  <br />
+                  <div>
+                    <label
+                      style="
+                        font-family:
+                          &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana,
+                          sans-serif;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        margin-right: 45%;
+                      "
+                    >
+                      Enter Password :
+                    </label>
+                    <input
+                      style="
+                        border: 1px solid gray;
+                        border-radius: 15px;
+                        padding: 10px;
+                        width: 60%;
+                        height: 20px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        margin: auto;
+                      "
+                      type="password"
+                      id="password"
+                      placeholder="Enter password ..."
+                      required
+                    />
+                  </div>
+                  <div style="display: flex">
+                    <input
+                      id="check"
+                      style="
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        margin-left: 20%;
+                      "
+                      type="checkbox"
+                    />
+                    <p>Show</p>
+                  </div>
+                  <br />
+                  <button
+                    id="submit"
+                    class="submit"
+                    style="
+                      display: flex;
+                      justify-content: center;
+                      align-items: center;
+                      margin: auto;
+                      border: 1px solid gray;
+                      border-radius: 10px;
+                      width: 30%;
+                      height: 40px;
+                      cursor: pointer;
+                      background-color: rgb(84, 84, 255);
+                      color: white;
+                    "
+                  >
+                    Login
+                  </button>
+                </form>
+                <br />
+              </section>
+              <div
                 style="
-                  display: flex;
-                  justify-content: center;
-                  align-items: center;
-                  margin: auto;
-                  border: 1px solid gray;
-                  border-radius: 10px;
-                  width: 30%;
-                  height: 40px;
-                  cursor: pointer;
-                  background-color: rgb(84, 84, 255);
-                  color: white;
+                  border: 1px solid none;
+                  border-radius: 1px;
+                  width: 100%;
+                  height: auto;
                 "
               >
-                Login
-              </button>
-            </form>
-          </section>
+                <h1
+                  style="
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 20px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    margin: auto;
+                  "
+                >
+                  -------------- Login Width Account --------------
+                </h1>
+                <br />
+                <div
+                  style="
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    margin: auto;
+                    gap: 3%;
+                  "
+                >
+                  <img
+                    class="box"
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/3840px-Google_%22G%22_logo.svg.png"
+                    alt=""
+                    style="
+                      border: 1px solid none;
+                      border-radius: 50%;
+                      width: 40px;
+                      height: 40px;
+                    "
+                  />
+                  <img
+                    class="box"
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/2023_Facebook_icon.svg/960px-2023_Facebook_icon.svg.png"
+                    alt=""
+                    style="
+                      border: 1px solid none;
+                      border-radius: 50%;
+                      width: 40px;
+                      height: 40px;
+                    "
+                  />
+                  <img
+                    class="box"
+                    src="https://img.freepik.com/premium-vector/email-letter-mail-message-subscribe-icon_1178600-1831.jpg?semt=ais_user_personalization&w=740&q=80"
+                    alt=""
+                    style="
+                      border: 1px solid none;
+                      border-radius: 50%;
+                      width: 50px;
+                      height: 50px;
+                    "
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -156,14 +258,28 @@
       style="
         border: 1px solid black;
         border-radius: 20px;
-        width: 10%;
+        width: 100px;
         height: auto;
         padding: 10px;
         cursor: pointer;
         background-color: rgb(50, 50, 150);
+        color: white;
       "
     >
       Back
     </button>
   </body>
+  <script>
+    const nameInput = document.getElementById("name");
+    const passwordInput = document.getElementById("password");
+    const checkBox = document.getElementById("check");
+
+    checkBox.addEventListener("change", function () {
+      if (checkBox.checked) {
+        passwordInput.type = "text";
+      } else {
+        passwordInput.type = "password";
+      }
+    });
+  </script>
 </html>

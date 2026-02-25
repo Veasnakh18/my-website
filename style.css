@@ -69,3 +69,576 @@
     box-shadow: none;
   }
 }
+
+/* --------------------scroll smooth--------------------- */
+.scroll-container {
+  display: flex;
+  overflow-x: auto;
+  /* gap: 20px; */
+  padding: 20px;
+  scroll-behavior: smooth;
+  background-color: #333;
+}
+.scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+.scroll-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+/* Item នីមួយៗ */
+.item {
+  min-width: 100%;
+  height: 400px;
+  background-color: #444;
+  border: 1px solid #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+#picture1 {
+  background-image: url("https://img.freepik.com/premium-photo/computer-memory-ram-motherboard_150455-1879.jpg?w=360");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#picture2 {
+  background-image: url("https://gamemaxpc.com/static/upload/image/20240921/1726910809205157.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#picture3 {
+  background-image: url("https://dlcdnwebimgs.asus.com/gain/F16EB30F-1A79-4F66-9A23-F1B1D120F4F3/w750/h470/fwebp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#picture4 {
+  background-image: url("https://raw.githubusercontent.com/qmk/qmk_firmware/3774a7fcdab5544fc787f4c200be05fcd417e31f/keyboards/planck/keymaps/yang/planck-with-rgb-underglow.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#picture5 {
+  background-image: url("https://i5.walmartimages.com/seo/Color-Changing-LED-Mouse_dcf2eec3-b9c7-431e-a0ae-7c017af9d0d4.96acca2bed1f29854ea39eeb1b96440e.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+#picture1_1 {
+  background-image: url("https://cdn.dribbble.com/users/49803/screenshots/3918394/attachments/892926/cocacola_pattern.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#picture2_2 {
+  background-image: url("https://kptmedia.ap-south-1.linodeobjects.com/2025/10/khmer-cookies.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#picture3_3 {
+  background-image: url("https://phumstore.eapp168.com/assets/uploads/803fc3880cd6eae33ecf686596338014.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 70%;
+}
+#picture4_4 {
+  background-image: url("https://s9.kh1.co/__image/w=600,h=600,fit=cover/51/51b4693130ce13a9cdf6e9ca667ca3ee5477d615.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 70%;
+}
+#picture5_5 {
+  background-image: url("https://aeonmall.sgp1.digitaloceanspaces.com/626489b7-2518-46c9-949a-21bb2b6664dc.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 50%;
+}
+/* ---------------------for search --------------- */
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+.button_search:hover {
+  transform: translateY(-4px);
+  transition: all 0.4s ease;
+  background-color: blue;
+  color: white;
+}
+.box_1 {
+  border: 1px solid gray;
+  border-radius: 10px;
+  padding: 2px;
+  width: 300px;
+  height: 300px;
+}
+.for_put_element {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  gap: 5%;
+}
+
+/* ------------------------------------------------------------------------------- */
+.click {
+  display: none;
+}
+.box_1:hover {
+  .click {
+    display: block;
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    width: 90%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    margin-top: 85%;
+    transition: all 0.3s ease;
+    transform: translateY(-3px);
+  }
+}
+.click:hover {
+  background-color: blue;
+  color: white;
+  box-shadow: 0 0 5px 3px green;
+  transition: all 0.3s ease;
+  transform: translateY(-3px);
+}
+.box_1:hover {
+  transition: all 0.3s ease;
+  transform: translateY(-3px);
+}
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.newbody {
+  background-color: #333; /* Black background */
+  color: white;
+  min-height: 100vh;
+}
+
+/* Navbar Styling */
+.navbar {
+  background-color: #14631a; /* Dark Green */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.circle {
+  width: 40px;
+  height: 40px;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: inline-block;
+  background-image: url("https://www.clipartmax.com/png/middle/437-4371249_my-account-logo-png.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.circle:hover {
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.blue-italic {
+  color: #3498db;
+  font-style: italic;
+  font-size: 22px;
+  margin: 20px 0;
+}
+
+/* Search Bar */
+.search-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+input[type="text"] {
+  width: 400px;
+  padding: 12px 20px;
+  border-radius: 25px;
+  border: 2px solid #ff0000; /* Red Border */
+  outline: none;
+  font-size: 16px;
+}
+
+.search-btn {
+  background-color: #0070c0; /* Blue */
+  color: white;
+  padding: 10px 30px;
+  border-radius: 15px;
+  border: 2px solid #ff0000; /* Red Border */
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background-color: #005a9e;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30%;
+  margin-right: 200px;
+}
+
+.text_hover:hover {
+  color: #3498db;
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+  text-shadow: 0 0 5px #3498db;
+}
+.circle:hover {
+  transform: rotate(360deg);
+  transition: all 0.3s ease;
+}
+
+/* for image */
+#box1 {
+  background-image: url("https://www.pcguide.com/wp-content/uploads/2025/12/Legion-Pro-7i.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#box2 {
+  background-image: url("https://hightech-lb.com/wp-content/uploads/2022/09/1_39e8fe9d-152f-46d9-bf76-e1b1a63a1803.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#box3 {
+  background-image: url("https://c1.neweggimages.com/productimage/nb640/BTETS24041904EUZ9D2.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#box4 {
+  background-image: url("https://id.store.asus.com/media/catalog/product/t/u/tuf_plastic_15_08_1.jpg?store=id_ID&image-type=image");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#box5 {
+  background-image: url("https://dlcdnwebimgs.asus.com/gain/3e19323f-de18-4bd0-95cf-471cc3940594/w800");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#box6 {
+  background-image: url("https://m.media-amazon.com/images/I/71J1oE7H8aL.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#box7 {
+  background-image: url("https://i5.walmartimages.com/seo/HP-Stream-14-Laptop-Intel-Celeron-N4000-4GB-SDRAM-32GB-eMMC-Office-365-1-yr-Brilliant-Black_d579aa66-7e24-4eb2-9686-521be769a755_2.09283250bd5d2a12834c2d4aaca652dd.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#box8 {
+  background-image: url("https://www.asus.com/media/Odin/Websites/global/Series/15.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+#box9 {
+  background-image: url("https://cdn.moglix.com/p/DBBPXisW9iyio-xxlarge.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+/* Responsive Design */
+/* @media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+  }
+} */
+
+/* Hide the checkbox */
+.menu-checkbox {
+  display: none;
+}
+
+/* Mobile Styling */
+@media (max-width: 768px) {
+  /* Show hamburger icon */
+  .hamburger {
+    display: block;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+  }
+
+  /* Stack Nav Links Vertically */
+  .nav-links {
+    display: none; /* Hidden by default on mobile */
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: #14631a;
+    padding: 20px 0;
+    text-align: center;
+    z-index: 100;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* Show menu when checkbox is clicked */
+  .menu-checkbox:checked ~ .nav-links {
+    display: block;
+  }
+
+  /* Adjust Search Bar for small screens */
+  .search-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px;
+  }
+
+  input[type="text"] {
+    width: 100%; /* Full width on mobile */
+    max-width: 300px;
+  }
+
+  .search-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+/* Hide hamburger on desktop */
+@media (min-width: 769px) {
+  .hamburger {
+    display: none;
+  }
+  .nav-links {
+    display: block !important;
+  }
+}
+
+/* Responsive Design */
+
+/* Container for all boxes */
+.for_put_element {
+  display: grid;
+  /* On mobile: 1 column. On desktop: 3 columns */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px; /* Space between boxes */
+  padding: 20px;
+  justify-items: center;
+}
+
+/* Individual Box Styling */
+.box_1 {
+  width: 100%;
+  max-width: 350px;
+  height: 250px; /* Adjust height as needed */
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-end; /* Puts button at the bottom */
+  justify-content: center;
+  padding-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.box_1:hover {
+  transform: translateY(-5px);
+  border-color: #3498db;
+}
+
+/* Button Styling */
+.click {
+  background-color: #0070c0;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Responsive adjustment for very small screens */
+@media (max-width: 480px) {
+  .for_put_element {
+    grid-template-columns: 1fr; /* Force 1 column */
+    padding: 10px;
+  }
+
+  .box_1 {
+    height: 200px; /* Slightly shorter on small phones */
+  }
+}
+
+/* Responsive for button title */
+
+/* This targets screens smaller than 768px (Tablets/Phones) */
+@media (max-width: 768px) {
+  /* Make the top 3 boxes stack vertically */
+  #black-bar {
+    flex-direction: column !important;
+    height: auto !important;
+  }
+
+  #black-bar .box {
+    width: 90% !important; /* Almost full width on mobile */
+    margin: 10px auto !important;
+  }
+
+  /* Make the "Electronic" and "For Food" labels stack */
+  div[style*="display: flex; flex-direction: row;"] {
+    flex-direction: column !important;
+  }
+
+  /* Make the bottom sections take full width */
+  div[style*="width: 50%"] {
+    width: 100% !important;
+  }
+
+  /* Allow the items like RAM, Monitor, etc. to wrap if they don't fit */
+  /* .scroll-container {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 10px;
+    padding: 15px !important;
+  } */
+
+  .item {
+    margin: 5px;
+  }
+}
+
+/* Responsive for title */
+
+/* Mobile Responsive Rules */
+@media (max-width: 768px) {
+  header {
+    font-size: 20px !important; /* Smaller font for mobile */
+    position: relative !important; /* Optional: change to relative so it doesn't cover content */
+  }
+
+  /* Stack the logo, main nav, and account nav vertically */
+  header > div {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center;
+    gap: 10px !important;
+  }
+
+  /* Make the navigation links wrap neatly */
+  .buttong_btn {
+    justify-content: center !important;
+    flex-wrap: wrap;
+    gap: 10px !important;
+    width: 100%;
+  }
+
+  /* Remove the auto margin so it centers on mobile */
+  .about {
+    margin-left: 0 !important;
+    justify-content: center !important;
+    padding-right: 0 !important;
+    width: 100%;
+  }
+
+  .btn,
+  .about1,
+  .account {
+    font-size: 14px; /* Easier to fit on one line */
+    padding: 8px !important;
+  }
+}
+
+/* Fix for very small phones */
+@media (max-width: 400px) {
+  .buttong_btn {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr; /* Two items per row */
+  }
+}
+@media (max-width: 400px) {
+  .none_for_phone {
+    display: none !important;
+  }
+}
+@media (max-width: 400px) {
+  .full_for_phone {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+    width: 100%;
+  }
+}

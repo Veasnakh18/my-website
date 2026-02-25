@@ -17,3 +17,17 @@ setInterval(() => {
     img.style.display = 1;
   }, 300);
 }, 3000);
+// ------------------------------------
+// const Box1 = document.getElementById("box1");
+// const click = document.getElementById("click");
+
+// Box1.addEventListener("mousemove", () => {
+//   if (click.style.display === "") {
+//     click.style.display = "block";
+//   }
+// });
+// Box1.addEventListener("mouseleave", () => {
+//   if (click.style.display === "block") {
+//     click.style.display = "none";
+//   }
+// });
